@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "id": "A900369",
+      "focus": [
+        "LOW_SAMPLE",
+        "preservation"
+      ]
+    },
+    {
+      "id": "A900301",
+      "focus": [
+        "local_change",
+        "title_meta"
+      ]
+    },
+    {
+      "id": "A900135",
+      "focus": [
+        "LOW_SAMPLE",
+        "internal_links"
+      ]
+    },
+    {
+      "id": "A900004",
+      "focus": [
+        "VAL-TITLE-PROMISE-001"
+      ]
+    },
+    {
+      "id": "A900008",
+      "focus": [
+        "internal_link_preserved_vs_held",
+        "commercial_freshness"
+      ]
+    },
+    {
+      "id": "A900001-award",
+      "focus": [
+        "VAL-JSON-001",
+        "VAL-EARNINGS-001"
+      ]
+    },
+    {
+      "id": "A900001-fortune",
+      "focus": [
+        "VAL-ANSWER-001",
+        "VAL-SOURCE-001",
+        "VAL-ID-001"
+      ]
+    },
+    {
+      "id": "A900020",
+      "focus": [
+        "VAL-RANK-001",
+        "VAL-MAINQUERY-001",
+        "VAL-JSON-001"
+      ]
+    },
+    {
+      "id": "A900006",
+      "focus": [
+        "VAL-FOOD-001",
+        "VAL-SERP-001",
+        "VAL-JSON-001"
+      ]
+    },
+    {
+      "id": "A900036",
+      "focus": [
+        "VAL-LANGUAGE-001",
+        "VAL-MAINQUERY-001"
+      ]
+    },
+    {
+      "id": "A900063",
+      "focus": [
+        "VAL-PRIVACY-001",
+        "VAL-FREE-001",
+        "VAL-APP-FRESHNESS-001",
+        "VAL-PRESENTATION-001"
+      ]
+    }
+  ]
+}
