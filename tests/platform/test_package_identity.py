@@ -8,8 +8,8 @@ def test_package_identity():
     identity = json.loads((ROOT / "PRODUCT_IDENTITY.json").read_text(encoding="utf-8"))
     assert identity["product_code"] == "WRITER"
     assert identity["repository_type"] == "CLAUDE_PACKAGE"
-    assert (ROOT / "VERSION").read_text(encoding="utf-8").strip() == "3.3.2-RC2"
-    assert (ROOT / "SHARED_VERSION").read_text(encoding="utf-8").strip() == "3.5.2"
+    assert (ROOT/'VERSION').read_text(encoding='utf-8').strip()=='3.6.0'
+    assert (ROOT / "SHARED_VERSION").read_text(encoding="utf-8").strip() == "3.5.1"
 
 
 def test_manifest_and_contracts_parse():
