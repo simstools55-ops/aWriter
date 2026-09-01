@@ -12,8 +12,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "73bc365581c1c8a6eccd36c78730bf6649e9837723476dd94f651e71b9da80df",
-      "size": 22624
+      "sha256": "ffeab5f7649ee4d1ff538366e67dcfd77c63097a18e6bf423277904ea2c287fb",
+      "size": 22800
     },
     {
       "path": "CLAUDE_DEPLOYMENT_MANIFEST.json",
@@ -27,8 +27,8 @@
     },
     {
       "path": "CLAUDE_PROJECT_INSTRUCTIONS.md",
-      "sha256": "ece03e13432f64d1ac6ed02e434476fda30ef745786be8817e4b2c54f49230c9",
-      "size": 19312
+      "sha256": "ac145d96e61b4c7bc120eb52ecf008e13e05a5ad0cea44b18253c4ff02fea391",
+      "size": 19521
     },
     {
       "path": "CLAUDE_UPDATE_GUIDE.md",
@@ -52,8 +52,8 @@
     },
     {
       "path": "Claude-Upload/CLAUDE_PROJECT_INSTRUCTIONS.md",
-      "sha256": "ece03e13432f64d1ac6ed02e434476fda30ef745786be8817e4b2c54f49230c9",
-      "size": 19312
+      "sha256": "ac145d96e61b4c7bc120eb52ecf008e13e05a5ad0cea44b18253c4ff02fea391",
+      "size": 19521
     },
     {
       "path": "Claude-Upload/CLAUDE_UPDATE_GUIDE.md",
@@ -72,13 +72,13 @@
     },
     {
       "path": "Claude-Upload/PROJECT_INSTRUCTIONS_TO_PASTE.md",
-      "sha256": "ece03e13432f64d1ac6ed02e434476fda30ef745786be8817e4b2c54f49230c9",
-      "size": 19312
+      "sha256": "ac145d96e61b4c7bc120eb52ecf008e13e05a5ad0cea44b18253c4ff02fea391",
+      "size": 19521
     },
     {
       "path": "Claude-Upload/RELEASE_NOTES_v3.6.0.md",
-      "sha256": "6290e57c707ab42d47bc51a1f37b8efe6b16e9cf4cef02c23eb1818afb3bfd0e",
-      "size": 911
+      "sha256": "f2b73c4aa29753fbb2635fc1f5762bc61f88e02513dfd910d8d3c3403406dfec",
+      "size": 1081
     },
     {
       "path": "Claude-Upload/SHARED_VERSION",
@@ -497,8 +497,8 @@
     },
     {
       "path": "Claude-Upload/runtime/output-validator.md",
-      "sha256": "739287172112aef0338db0d2fd9526b0a9c898c95a20afbf7f085d3ebb3d60fa",
-      "size": 4741
+      "sha256": "198fc93aa4a217a8f13401b587bc09ad9d58c0b0f0cead65814adbfc842dd152",
+      "size": 4989
     },
     {
       "path": "Claude-Upload/runtime/progressive-editing-engine-v2.0.md",
@@ -1492,8 +1492,8 @@
     },
     {
       "path": "Claude-Upload/shared/presentation/PRESENTATION_STANDARD_V1.md",
-      "sha256": "7624a2ef4e9cf7921759e3aabfbfc5a72748255ebcbe9749b0e04fc8c23ccd3d",
-      "size": 2270
+      "sha256": "798a76f06de544d5588263a5cb55901c7546f235b16ea8b9c5896fbf86dde63c",
+      "size": 2680
     },
     {
       "path": "Claude-Upload/shared/product/revenue-first-validation-principle.md",
@@ -1952,8 +1952,8 @@
     },
     {
       "path": "Claude-Upload/shared-presentation/PRESENTATION_STANDARD_V1.md",
-      "sha256": "7624a2ef4e9cf7921759e3aabfbfc5a72748255ebcbe9749b0e04fc8c23ccd3d",
-      "size": 2270
+      "sha256": "798a76f06de544d5588263a5cb55901c7546f235b16ea8b9c5896fbf86dde63c",
+      "size": 2680
     },
     {
       "path": "Claude-Upload/templates/IMPROVEMENT_REQUEST_TEMPLATE.json",
@@ -1962,8 +1962,8 @@
     },
     {
       "path": "Claude-Upload/templates/response-template.md",
-      "sha256": "de7fd196d1f8fbc24b5d239beabb9e11b28dc0e9189b8b2ea1ef3e2a854bd068",
-      "size": 2953
+      "sha256": "e34c6b1e4d14c9d01458ccff3fb2e19192f20bb11a2eac665aee8da00e80b660",
+      "size": 3385
     },
     {
       "path": "DEPLOYMENT_TEST.md",
@@ -2032,8 +2032,8 @@
     },
     {
       "path": "PROJECT_INSTRUCTIONS_TO_PASTE.md",
-      "sha256": "ece03e13432f64d1ac6ed02e434476fda30ef745786be8817e4b2c54f49230c9",
-      "size": 19312
+      "sha256": "ac145d96e61b4c7bc120eb52ecf008e13e05a5ad0cea44b18253c4ff02fea391",
+      "size": 19521
     },
     {
       "path": "PROJECT_RESET_CHECKLIST.md",
@@ -2052,8 +2052,8 @@
     },
     {
       "path": "QA_v3.6.0.md",
-      "sha256": "a7c21cc72a327a11258651aa4a7df6645f59888ca2384caf3012e99200c7827d",
-      "size": 1009
+      "sha256": "86dcda1b3b920a55bf3a774ce1f8606f5d8c82893b9589dafb154a2e8497206a",
+      "size": 1274
     },
     {
       "path": "QUALITY_FREEZE_REPORT_v0.2.0.md",
@@ -2607,8 +2607,8 @@
     },
     {
       "path": "RELEASE_NOTES_v3.6.0.md",
-      "sha256": "6290e57c707ab42d47bc51a1f37b8efe6b16e9cf4cef02c23eb1818afb3bfd0e",
-      "size": 911
+      "sha256": "f2b73c4aa29753fbb2635fc1f5762bc61f88e02513dfd910d8d3c3403406dfec",
+      "size": 1081
     },
     {
       "path": "SELF_QA_RUNTIME_INSTRUCTIONS.md",
@@ -3392,8 +3392,8 @@
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/CLAUDE_PROJECT_INSTRUCTIONS.md",
-      "sha256": "ece03e13432f64d1ac6ed02e434476fda30ef745786be8817e4b2c54f49230c9",
-      "size": 19312
+      "sha256": "ac145d96e61b4c7bc120eb52ecf008e13e05a5ad0cea44b18253c4ff02fea391",
+      "size": 19521
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/CLAUDE_UPDATE_GUIDE.md",
@@ -3467,8 +3467,8 @@
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/PROJECT_INSTRUCTIONS_TO_PASTE.md",
-      "sha256": "ece03e13432f64d1ac6ed02e434476fda30ef745786be8817e4b2c54f49230c9",
-      "size": 19312
+      "sha256": "ac145d96e61b4c7bc120eb52ecf008e13e05a5ad0cea44b18253c4ff02fea391",
+      "size": 19521
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/PROJECT_RESET_CHECKLIST.md",
@@ -3502,8 +3502,8 @@
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/RELEASE_NOTES_v3.6.0.md",
-      "sha256": "6290e57c707ab42d47bc51a1f37b8efe6b16e9cf4cef02c23eb1818afb3bfd0e",
-      "size": 911
+      "sha256": "f2b73c4aa29753fbb2635fc1f5762bc61f88e02513dfd910d8d3c3403406dfec",
+      "size": 1081
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/SELF_QA_RUNTIME_INSTRUCTIONS.md",
@@ -6592,8 +6592,8 @@
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/runtime/output-validator.md",
-      "sha256": "739287172112aef0338db0d2fd9526b0a9c898c95a20afbf7f085d3ebb3d60fa",
-      "size": 4741
+      "sha256": "198fc93aa4a217a8f13401b587bc09ad9d58c0b0f0cead65814adbfc842dd152",
+      "size": 4989
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/runtime/overview/SIMS_WRITER_RUNTIME_PROMPT_v0.2.0.md",
@@ -8082,8 +8082,8 @@
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/shared/presentation/PRESENTATION_STANDARD_V1.md",
-      "sha256": "7624a2ef4e9cf7921759e3aabfbfc5a72748255ebcbe9749b0e04fc8c23ccd3d",
-      "size": 2270
+      "sha256": "798a76f06de544d5588263a5cb55901c7546f235b16ea8b9c5896fbf86dde63c",
+      "size": 2680
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/shared/product/revenue-first-validation-principle.md",
@@ -8597,8 +8597,8 @@
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/templates/response-template.md",
-      "sha256": "de7fd196d1f8fbc24b5d239beabb9e11b28dc0e9189b8b2ea1ef3e2a854bd068",
-      "size": 2953
+      "sha256": "e34c6b1e4d14c9d01458ccff3fb2e19192f20bb11a2eac665aee8da00e80b660",
+      "size": 3385
     },
     {
       "path": "distribution/SIMS-aWriter-v3.6.0/templates/runtime-stage-template.md",
@@ -11307,8 +11307,8 @@
     },
     {
       "path": "runtime/output-validator.md",
-      "sha256": "739287172112aef0338db0d2fd9526b0a9c898c95a20afbf7f085d3ebb3d60fa",
-      "size": 4741
+      "sha256": "198fc93aa4a217a8f13401b587bc09ad9d58c0b0f0cead65814adbfc842dd152",
+      "size": 4989
     },
     {
       "path": "runtime/overview/SIMS_WRITER_RUNTIME_PROMPT_v0.2.0.md",
@@ -12797,8 +12797,8 @@
     },
     {
       "path": "shared/presentation/PRESENTATION_STANDARD_V1.md",
-      "sha256": "7624a2ef4e9cf7921759e3aabfbfc5a72748255ebcbe9749b0e04fc8c23ccd3d",
-      "size": 2270
+      "sha256": "798a76f06de544d5588263a5cb55901c7546f235b16ea8b9c5896fbf86dde63c",
+      "size": 2680
     },
     {
       "path": "shared/product/revenue-first-validation-principle.md",
@@ -13312,8 +13312,8 @@
     },
     {
       "path": "templates/response-template.md",
-      "sha256": "de7fd196d1f8fbc24b5d239beabb9e11b28dc0e9189b8b2ea1ef3e2a854bd068",
-      "size": 2953
+      "sha256": "e34c6b1e4d14c9d01458ccff3fb2e19192f20bb11a2eac665aee8da00e80b660",
+      "size": 3385
     },
     {
       "path": "templates/runtime-stage-template.md",
@@ -14397,8 +14397,8 @@
     },
     {
       "path": "tests/test_v3_6_0_rich_copy.py",
-      "sha256": "6d85855a501d4c56be2acb935b31637c89f95bd8b56490b1fa2f51dc9ad2cef2",
-      "size": 874
+      "sha256": "3d642ec72a2f0698535f14508ef2510ed34ebbdf9ef2c16d3faf52eb61023ece",
+      "size": 961
     },
     {
       "path": "tests/unit/test_article_snapshot_models.py",
