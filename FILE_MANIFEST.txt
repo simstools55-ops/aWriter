@@ -108,10 +108,14 @@ Claude-Upload/runtime/serp-analysis-input-contract-v2.0.md
 Claude-Upload/runtime/serp-evidence-gate-v2.0.md
 Claude-Upload/runtime/user-output-compactness-v2.0.md
 Claude-Upload/schemas/SIMS_FEEDBACK_V2.schema.json
+Claude-Upload/shared-presentation/HUMAN_EXPERIENCE_ARCHITECTURE_V1.md
+Claude-Upload/shared-presentation/HUMAN_OUTPUT_POLICY_V1.md
+Claude-Upload/shared-presentation/HUMAN_USABILITY_GATE_V1.md
+Claude-Upload/shared-presentation/MACHINE_OUTPUT_POLICY_V1.md
+Claude-Upload/shared-presentation/PRESENTATION_STANDARD_V1.md
 Claude-Upload/shared/.gitignore
 Claude-Upload/shared/CHANGELOG.md
 Claude-Upload/shared/COMPATIBILITY_MATRIX.md
-Claude-Upload/shared/FILE_MANIFEST.txt
 Claude-Upload/shared/LICENSE
 Claude-Upload/shared/PLATFORM_MANIFEST.json
 Claude-Upload/shared/PRODUCT_IDENTITY.json
@@ -152,7 +156,6 @@ Claude-Upload/shared/RELEASE_NOTES_v3.3.0.md
 Claude-Upload/shared/RELEASE_NOTES_v3.4.0.md
 Claude-Upload/shared/RELEASE_NOTES_v3.5.0.md
 Claude-Upload/shared/RELEASE_NOTES_v3.5.1.md
-Claude-Upload/shared/SHA256SUMS.txt
 Claude-Upload/shared/VERSION
 Claude-Upload/shared/architecture/CLAUDE_OPERATIONS.md
 Claude-Upload/shared/architecture/END_TO_END_WORKFLOW.md
@@ -267,7 +270,6 @@ Claude-Upload/shared/learning/LEARNING_INTAKE_TEMPLATE.md
 Claude-Upload/shared/learning/LEARNING_REGISTRY.json
 Claude-Upload/shared/learning/LEARNING_SPRINT_PLAYBOOK.md
 Claude-Upload/shared/learning/README.md
-Claude-Upload/shared/manifest.json
 Claude-Upload/shared/mappings/article-creator/application-mapping.md
 Claude-Upload/shared/mappings/writer/application-mapping.md
 Claude-Upload/shared/patterns/answer-first-pattern.md
@@ -384,11 +386,6 @@ Claude-Upload/shared/validation/seo-critical-auto-repair-validation.md
 Claude-Upload/shared/validation/shared-knowledge-validation.md
 Claude-Upload/shared/validation/temporal-lifecycle-validation.md
 Claude-Upload/shared/validation/validation-message-integrity.md
-Claude-Upload/shared-presentation/HUMAN_EXPERIENCE_ARCHITECTURE_V1.md
-Claude-Upload/shared-presentation/HUMAN_OUTPUT_POLICY_V1.md
-Claude-Upload/shared-presentation/HUMAN_USABILITY_GATE_V1.md
-Claude-Upload/shared-presentation/MACHINE_OUTPUT_POLICY_V1.md
-Claude-Upload/shared-presentation/PRESENTATION_STANDARD_V1.md
 Claude-Upload/templates/IMPROVEMENT_REQUEST_TEMPLATE.json
 Claude-Upload/templates/response-template.md
 DEPLOYMENT_TEST.md
@@ -408,7 +405,7 @@ PROJECT_INSTRUCTIONS_TO_PASTE.md
 PROJECT_RESET_CHECKLIST.md
 PUBLICATION_PIPELINE_LOCK.md
 QA_FINAL_REVIEW_CHECKLIST.md
-QA_v3.6.0.md
+QA_v3.6.1.md
 QUALITY_FREEZE_REPORT_v0.2.0.md
 README.md
 RELEASE_ACCEPTANCE_v0.15.3-alpha.1.md
@@ -520,6 +517,7 @@ RELEASE_NOTES_v3.5.0.md
 RELEASE_NOTES_v3.5.1.md
 RELEASE_NOTES_v3.5.2.md
 RELEASE_NOTES_v3.6.0.md
+RELEASE_NOTES_v3.6.1.md
 SELF_QA_RUNTIME_INSTRUCTIONS.md
 SETUP_GUIDE.md
 SETUP_GUIDE_v3.2.0.md
@@ -874,11 +872,11 @@ distribution/SIMS-aWriter-v3.6.0/knowledge/contradiction-pattern-registry.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/coverage-pattern-library.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/ctr_opportunity/README.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/ctr_opportunity/ctr_opportunity_policy_v1.json
+distribution/SIMS-aWriter-v3.6.0/knowledge/diagnosis-type-registry.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/diagnosis/README.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/diagnosis/diagnosis_codes.json
 distribution/SIMS-aWriter-v3.6.0/knowledge/diagnosis/rules/README.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/diagnosis/rules/final_diagnosis_rules_v1.json
-distribution/SIMS-aWriter-v3.6.0/knowledge/diagnosis-type-registry.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/diagnostic_rules/README.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/diagnostic_rules/core_diagnostic_rules_v1.json
 distribution/SIMS-aWriter-v3.6.0/knowledge/diagnostic_rules/diagnostic_rule_engine_policy_v1.json
@@ -886,11 +884,11 @@ distribution/SIMS-aWriter-v3.6.0/knowledge/differential/README.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/differential/rules/README.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/differential/rules/differential_rules_v1.json
 distribution/SIMS-aWriter-v3.6.0/knowledge/entity-consistency-rules.md
+distribution/SIMS-aWriter-v3.6.0/knowledge/evidence-level-registry.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/evidence/README.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/evidence/evidence_codes.json
 distribution/SIMS-aWriter-v3.6.0/knowledge/evidence/rules/README.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/evidence/rules/evidence_rules_v1.json
-distribution/SIMS-aWriter-v3.6.0/knowledge/evidence-level-registry.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/explainability/README.md
 distribution/SIMS-aWriter-v3.6.0/knowledge/explainability/explainability_policy_v1.json
 distribution/SIMS-aWriter-v3.6.0/knowledge/external_factors/external_demand_policy_v1.json
@@ -1042,7 +1040,6 @@ distribution/SIMS-aWriter-v3.6.0/learning/schemas/SWLS_USER_FEEDBACK.schema.json
 distribution/SIMS-aWriter-v3.6.0/learning/templates/LEARNING_RECORD_TEMPLATE.json
 distribution/SIMS-aWriter-v3.6.0/learning/templates/MEASUREMENT_TEMPLATE.json
 distribution/SIMS-aWriter-v3.6.0/learning/templates/USER_FEEDBACK_TEMPLATE.json
-distribution/SIMS-aWriter-v3.6.0/manifest.json
 distribution/SIMS-aWriter-v3.6.0/migrations/sims-core/asset-mapping.md
 distribution/SIMS-aWriter-v3.6.0/migrations/sims-core/migration-framework-v1.0.md
 distribution/SIMS-aWriter-v3.6.0/migrations/sims-core/migration-inventory.yaml
@@ -1419,7 +1416,6 @@ distribution/SIMS-aWriter-v3.6.0/shared/CHANGELOG.md
 distribution/SIMS-aWriter-v3.6.0/shared/COMPATIBILITY_MATRIX.md
 distribution/SIMS-aWriter-v3.6.0/shared/Decision-Support.md
 distribution/SIMS-aWriter-v3.6.0/shared/Evidence-Transparency.md
-distribution/SIMS-aWriter-v3.6.0/shared/FILE_MANIFEST.txt
 distribution/SIMS-aWriter-v3.6.0/shared/Hidden-Anxiety.md
 distribution/SIMS-aWriter-v3.6.0/shared/Intent-Analysis.md
 distribution/SIMS-aWriter-v3.6.0/shared/Internal-Link-Semantics.md
@@ -1464,7 +1460,6 @@ distribution/SIMS-aWriter-v3.6.0/shared/RELEASE_NOTES_v3.4.0.md
 distribution/SIMS-aWriter-v3.6.0/shared/RELEASE_NOTES_v3.5.0.md
 distribution/SIMS-aWriter-v3.6.0/shared/RELEASE_NOTES_v3.5.1.md
 distribution/SIMS-aWriter-v3.6.0/shared/SERP-Entity-Preservation.md
-distribution/SIMS-aWriter-v3.6.0/shared/SHA256SUMS.txt
 distribution/SIMS-aWriter-v3.6.0/shared/SNAPSHOT_MANIFEST.json
 distribution/SIMS-aWriter-v3.6.0/shared/SNAPSHOT_README.md
 distribution/SIMS-aWriter-v3.6.0/shared/SNAPSHOT_SCOPE.json
@@ -1585,7 +1580,6 @@ distribution/SIMS-aWriter-v3.6.0/shared/learning/LEARNING_INTAKE_TEMPLATE.md
 distribution/SIMS-aWriter-v3.6.0/shared/learning/LEARNING_REGISTRY.json
 distribution/SIMS-aWriter-v3.6.0/shared/learning/LEARNING_SPRINT_PLAYBOOK.md
 distribution/SIMS-aWriter-v3.6.0/shared/learning/README.md
-distribution/SIMS-aWriter-v3.6.0/shared/manifest.json
 distribution/SIMS-aWriter-v3.6.0/shared/mappings/article-creator/application-mapping.md
 distribution/SIMS-aWriter-v3.6.0/shared/mappings/writer/application-mapping.md
 distribution/SIMS-aWriter-v3.6.0/shared/patterns/answer-first-pattern.md
@@ -1818,11 +1812,11 @@ knowledge/contradiction-pattern-registry.md
 knowledge/coverage-pattern-library.md
 knowledge/ctr_opportunity/README.md
 knowledge/ctr_opportunity/ctr_opportunity_policy_v1.json
+knowledge/diagnosis-type-registry.md
 knowledge/diagnosis/README.md
 knowledge/diagnosis/diagnosis_codes.json
 knowledge/diagnosis/rules/README.md
 knowledge/diagnosis/rules/final_diagnosis_rules_v1.json
-knowledge/diagnosis-type-registry.md
 knowledge/diagnostic_rules/README.md
 knowledge/diagnostic_rules/core_diagnostic_rules_v1.json
 knowledge/diagnostic_rules/diagnostic_rule_engine_policy_v1.json
@@ -1830,11 +1824,11 @@ knowledge/differential/README.md
 knowledge/differential/rules/README.md
 knowledge/differential/rules/differential_rules_v1.json
 knowledge/entity-consistency-rules.md
+knowledge/evidence-level-registry.md
 knowledge/evidence/README.md
 knowledge/evidence/evidence_codes.json
 knowledge/evidence/rules/README.md
 knowledge/evidence/rules/evidence_rules_v1.json
-knowledge/evidence-level-registry.md
 knowledge/explainability/README.md
 knowledge/explainability/explainability_policy_v1.json
 knowledge/external_factors/external_demand_policy_v1.json
@@ -2362,7 +2356,6 @@ shared/CHANGELOG.md
 shared/COMPATIBILITY_MATRIX.md
 shared/Decision-Support.md
 shared/Evidence-Transparency.md
-shared/FILE_MANIFEST.txt
 shared/Hidden-Anxiety.md
 shared/Intent-Analysis.md
 shared/Internal-Link-Semantics.md
@@ -2407,7 +2400,6 @@ shared/RELEASE_NOTES_v3.4.0.md
 shared/RELEASE_NOTES_v3.5.0.md
 shared/RELEASE_NOTES_v3.5.1.md
 shared/SERP-Entity-Preservation.md
-shared/SHA256SUMS.txt
 shared/SNAPSHOT_MANIFEST.json
 shared/SNAPSHOT_README.md
 shared/SNAPSHOT_SCOPE.json
@@ -2528,7 +2520,6 @@ shared/learning/LEARNING_INTAKE_TEMPLATE.md
 shared/learning/LEARNING_REGISTRY.json
 shared/learning/LEARNING_SPRINT_PLAYBOOK.md
 shared/learning/README.md
-shared/manifest.json
 shared/mappings/article-creator/application-mapping.md
 shared/mappings/writer/application-mapping.md
 shared/patterns/answer-first-pattern.md
@@ -2666,8 +2657,8 @@ templates/ten-article-summary-template.md
 tests/REAL_ARTICLE_REGRESSION_BASELINE_v1.0.0.md
 tests/conftest.py
 tests/consistency-regression-manifest.md
-tests/contract/validate_fixtures.py
 tests/contract-regression-manifest.md
+tests/contract/validate_fixtures.py
 tests/contracts/README.md
 tests/contracts/test_contract_examples.py
 tests/decisions/test_decision_assets.py
@@ -2738,7 +2729,6 @@ tests/golden/cases/gc-new-001-new-how-to.json
 tests/golden/cases/gc-rec-012-placeholder-recovery.json
 tests/golden/cases/gc-trb-005-troubleshooting-safe.json
 tests/golden/cases/gc-upd-004-outdated-content.json
-tests/golden/manifest.json
 tests/golden/reports/latest-report.json
 tests/golden/test_golden_uat.py
 tests/golden/uat-strategy-v1.0.md
@@ -2806,10 +2796,10 @@ tests/publication-qa/test_regression_hotfix_v1_3_8.py
 tests/publication-qa/test_self_review_runtime.py
 tests/publication-qa/test_validation_auditability_v1_4_0.py
 tests/publication-qa/test_validation_message_integrity_v1_3_9.py
+tests/quality-freeze-v0.2.0/test_quality_freeze_final.py
 tests/quality-freeze/examples/invalid-budget-v2.json
 tests/quality-freeze/examples/valid-v2.json
 tests/quality-freeze/test_quality_freeze.py
-tests/quality-freeze-v0.2.0/test_quality_freeze_final.py
 tests/quality-gate-regression-manifest.md
 tests/quality-rules/README.md
 tests/quality-rules/test_quality_assets.py
@@ -2817,6 +2807,7 @@ tests/rc-hotfix-v0.2.2/README.md
 tests/rc-hotfix-v0.2.2/real-article-regression-manifest.json
 tests/rc-hotfix-v0.2.2/test_rc_hotfix.py
 tests/refinement/test_targeted_refinement.py
+tests/regression-acceptance-criteria.md
 tests/regression/official-v1/README.md
 tests/regression/official-v1/cases/REG-001/README.md
 tests/regression/official-v1/cases/REG-001/case.json
@@ -2833,12 +2824,10 @@ tests/regression/official-v1/cases/REG-004/expected_qa.json
 tests/regression/official-v1/cases/REG-005/README.md
 tests/regression/official-v1/cases/REG-005/case.json
 tests/regression/official-v1/cases/REG-005/expected_qa.json
-tests/regression/official-v1/manifest.json
-tests/regression-acceptance-criteria.md
+tests/release-a/README.md
 tests/release/test_claude_package_consistency.py
 tests/release/test_release_candidate_integrity.py
 tests/release/test_v3_0_0_architecture.py
-tests/release-a/README.md
 tests/runtime/test_quality_foundation.py
 tests/runtime/test_quality_runtime.py
 tests/runtime/test_revenue_first_v3_1_0.py

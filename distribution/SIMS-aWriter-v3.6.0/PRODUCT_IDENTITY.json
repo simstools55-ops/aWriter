@@ -5,7 +5,7 @@
   "repository_type": "PRODUCT",
   "platform": "SIMS Editorial Platform",
   "platform_compatibility": "1.x",
-  "current_version": "3.6.0",
+  "current_version": "3.6.1",
   "shared_version": "3.5.1",
   "release_status": "MINOR",
   "notes": "MINOR: Human Layer rich-copy projection for WYSIWYG/visual editors; rendered tables and clickable internal links remain semantically synchronized with Machine Layer markup."
