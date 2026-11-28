@@ -1,0 +1,22 @@
+{
+  "deployment_manifest_version": "1.0",
+  "package_name": "SIMS-Writer-Claude",
+  "package_version": "4.0.4",
+  "product_code": "WRITER",
+  "shared_version": "3.5.1",
+  "platform_compatibility": "1.x",
+  "upload_method": "UPLOAD_DISTRIBUTION_CONTENTS",
+  "upload_directory": "02_コンテキスト",
+  "replace_existing_project_files": true,
+  "required_files": [
+    "01_プロジェクト指示/CLAUDE_PROJECT_INSTRUCTIONS.md",
+    "02_コンテキスト/contracts/json/SIMS_WRITER_TREATMENT_REQUEST_V1.schema.json",
+    "02_コンテキスト/contracts/json/SIMS_WRITER_TREATMENT_RESULT_V1.schema.json"
+  ],
+  "forbidden_files": [
+    "tests/",
+    "examples/",
+    "historical release notes/"
+  ],
+  "generated_at": "2026-10-20T00:00:00+09:00"
+}

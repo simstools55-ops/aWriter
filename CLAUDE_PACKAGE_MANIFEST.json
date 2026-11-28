@@ -1,6 +1,6 @@
 {
   "package_name": "SIMS-Writer-Claude",
-  "package_version": "4.0.0",
+  "package_version": "4.0.6",
   "product_code": "WRITER",
   "compatible_product_versions": [
     "4.0.x"
@@ -15,6 +15,54 @@
   "legacy_compatibility": [
     "SIMS_FEEDBACK_V2 2.1 / 3.0 / 4.2"
   ],
-  "deployment_method": "Claude-Upload",
-  "generated_at": "2026-09-01T00:00:00+09:00"
+  "deployment_method": "distribution",
+  "generated_at": "2026-11-28T09:00:00+09:00",
+  "distribution_root": "distribution",
+  "files": [
+    {
+      "path": "01_指示/CLAUDE_PROJECT_INSTRUCTIONS.md",
+      "sha256": "4311140515ab438d20e4b13428c6b1914cd2a64340622eb1ea2ffcafb0957673",
+      "size": 26972
+    },
+    {
+      "path": "02_コンテキスト/01_WRITER_RUNTIME.md",
+      "sha256": "8293cc90d0dc1a59678b0c462815d500596044f8fad4da68bd15f755580f7e4c",
+      "size": 36824
+    },
+    {
+      "path": "02_コンテキスト/02_WRITER_CONTRACTS.md",
+      "sha256": "30b99c18f4e751ae3d536f1b279788b50318eaf69123218be26a91705ad9064b",
+      "size": 17388
+    },
+    {
+      "path": "02_コンテキスト/03_WRITER_SCHEMAS.md",
+      "sha256": "310f31361ea848bf6b5545dddad8b0613ea2774a3b3a1661a1c7e618022fc29e",
+      "size": 58911
+    },
+    {
+      "path": "02_コンテキスト/04_WRITER_KNOWLEDGE.md",
+      "sha256": "3b34b82de0166fe03549e6e59bfa4f31fe61dae2d7b99e30d7efa32b8dec8e13",
+      "size": 39307
+    },
+    {
+      "path": "02_コンテキスト/05_WRITER_SHARED.md",
+      "sha256": "ca8ca6d0874c96606fdc94c11d656496b9fabdb691063bafaa2c791b6eac1c18",
+      "size": 158818
+    },
+    {
+      "path": "02_コンテキスト/06_WRITER_TEMPLATES.md",
+      "sha256": "b079cad17893ead5cc0e99da513d4129026a5e7660883c1477c96b45d817a67c",
+      "size": 7269
+    },
+    {
+      "path": "02_コンテキスト/07_WRITER_MISC.md",
+      "sha256": "7395a17630e0218b3fe81d084a7e424e6076f48de0f0ea20c8ae5c1b772f53d3",
+      "size": 209
+    },
+    {
+      "path": "はじめにお読みください.txt",
+      "sha256": "7b660e74a18196e2eff8bacbe7832e8d6ec55fbbfdc1dff412fa1f14f4d93186",
+      "size": 1594
+    }
+  ]
 }

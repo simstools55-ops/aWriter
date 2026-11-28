@@ -1,10 +1,9 @@
-> v4.0.0: Manager正規依頼受付ゲートを追加。Claude Project Instructionsの更新が必須。詳細: docs/SIMS_WRITER_REQUEST_GATE_V4.md
 
 # aWriter
 
 既存記事を、検索意図・Search Console・SERP・根拠・既存価値の保全に基づいて改善する、SIMS Editorial Platformの治療専門製品です。
 
-- Product Version: `3.6.1`
+- Product Version: `4.0.6`
 - Platform Compatibility: `SIMS Editorial Platform 1.x`
 - Shared Version: `3.5.1`
 - Repository Type: `Product`
@@ -32,7 +31,7 @@ Writerは診断Caseを管理せず、新記事作成や記事統合を直接実�
 
 ## Repository境界
 
-Claude Project用パッケージは別Repositoryの`SIMS-Writer-Claude`で管理します。Doctor実装・Doctor診断Runtimeは本Repositoryに含めません。
+Claude配布正本は本Repositoryの `distribution/` です。旧配布資産は archive/v4.0.4 に保存しています。Doctor実装・Doctor診断Runtimeは本Repositoryに含めません。
 
 ## Test
 

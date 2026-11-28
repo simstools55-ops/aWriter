@@ -5,8 +5,8 @@
   "repository_type": "PRODUCT",
   "platform": "SIMS Editorial Platform",
   "platform_compatibility": "1.x",
-  "current_version": "4.0.0",
+  "current_version": "4.0.6",
   "shared_version": "3.5.1",
-  "release_status": "MAJOR",
-  "notes": "MAJOR: Manager-issued request acceptance gate aligned with aDoctor v1.5.3; existing normal-improvement text and structured referral contracts retained."
+  "release_status": "RELEASE_CANDIDATE",
+  "notes": "Distribution consolidation; live acceptance pending."
 }

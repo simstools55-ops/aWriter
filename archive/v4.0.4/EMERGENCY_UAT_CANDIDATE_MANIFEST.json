@@ -1,0 +1,15 @@
+{
+  "product": "aWriter",
+  "base_version": "4.0.0",
+  "status": "UAT_CANDIDATE_NOT_RELEASED",
+  "source_archive": "SIMS-aWriter-v4.0.0-Repository(2).zip",
+  "modified_files": [
+    "CLAUDE_PROJECT_INSTRUCTIONS.md",
+    "Claude-Upload/CLAUDE_PROJECT_INSTRUCTIONS.md"
+  ],
+  "added_files": [
+    "docs/EMERGENCY_UAT_CONTRACT.md"
+  ],
+  "contract_sha256": "fdfc600bc7554500db2de1e1f5b3d77cd8a21c37e2c304da899528e042125b54",
+  "note": "Version deliberately unchanged pending Claude and Apps Script live tests."
+}

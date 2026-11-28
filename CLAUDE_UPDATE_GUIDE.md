@@ -1,13 +1,30 @@
-> v4.0.0: Manager正規依頼受付ゲートを追加。Claude Project Instructionsの更新が必須。詳細: docs/SIMS_WRITER_REQUEST_GATE_V4.md
+SIMS aWriter v4.0.6
+Claudeセットアップ手順
 
-# Claude Project更新ガイド
+■ 1．ZIPファイルの解凍
+ダウンロードしたZIPを解凍してください。
 
-対象：SIMS Writer Claude 3.3.2-RC1
+■ 2．Claudeプロジェクトの作成
+新規の場合はプロジェクト名を「aWriter v4.0.6」に設定します。
+更新の場合は既存プロジェクトを使用し、名前を更新します。
 
-1. Claude Projectの既存Knowledgeファイルをすべて削除します。
-2. `Claude-Upload/`を開き、中身をすべてアップロードします。
-3. `CLAUDE_PROJECT_INSTRUCTIONS.md`の本文をProject Instructions欄へ貼り付けます。
-4. 新しいチャットで`DEPLOYMENT_TEST.md`の確認文を実行します。
-5. Product Version `3.3.2-RC1`、Shared Version `3.5.0`が一致することを確認します。
+■ 3．「指示」の設定
+① プロジェクト画面の「指示」の「編集」を押します。
+② 01_指示 内の CLAUDE_PROJECT_INSTRUCTIONS.md を開き、全文をコピーします。
+③ 古い指示があれば全文を削除し、新しい指示を貼り付けて保存します。
 
-`shared/SNAPSHOT_MANIFEST.json`や`shared/VERSION`は投入禁止です。正本は`shared/platform/SNAPSHOT_MANIFEST.json`です。
+■ 4．「コンテキスト」の設定
+更新の場合は先に「コンテキスト」を開き、右上の「選択」を押して旧製品ファイルをすべて選択し、左上のごみ箱アイコンで削除します。独自追加ファイルは誤って削除しないでください。
+右上の「追加」を押し、02_コンテキスト フォルダーを指定して追加します。
+
+■ 5．セットアップ完了の確認
+指示が新しい内容であること、旧製品ファイルが残っていないこと、次の7ファイルが登録されていることを確認してください。
+・01_WRITER_RUNTIME.md
+・02_WRITER_CONTRACTS.md
+・03_WRITER_SCHEMAS.md
+・04_WRITER_KNOWLEDGE.md
+・05_WRITER_SHARED.md
+・06_WRITER_TEMPLATES.md
+・07_WRITER_MISC.md
+
+この説明書はClaudeに追加しません。「メモリ」「予定済み」の設定は不要です。
