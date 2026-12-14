@@ -1,6 +1,6 @@
 {
   "package": "SIMS-Writer",
-  "version": "4.0.6",
+  "version": "4.1.0",
   "files": [
     {
       "path": ".gitignore",
@@ -14,33 +14,33 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "8908a8a3a9d1ea96a7b17e88cc4789782c67f5eb6a76083b055cca588a51b659",
-      "size": 23272
+      "sha256": "dda375e906cfd9c55390903a2cf20c9cd3e16b506d90e8f2e61e09a9d527200b",
+      "size": 23722
     },
     {
       "path": "CLAUDE_DEPLOYMENT_MANIFEST.json",
-      "sha256": "7540438ace9fcd10a71f147f536beffdff3323b4ef93e8cffc798d40229916cb",
-      "size": 2611
+      "sha256": "153e962d4eb957c99d7f8202592b2189728a8ba7384d1826af47f3203f241736",
+      "size": 2880
     },
     {
       "path": "CLAUDE_PACKAGE_MANIFEST.json",
-      "sha256": "96fcdb1fa207c17c37fa0863a8050eb3bd8ee404519c98b54bc7a9bd2a66e934",
-      "size": 2160
+      "sha256": "a9b2e3209074f62ec291428fcf345cd366286d6da192c5375341a26373da7fa9",
+      "size": 2382
     },
     {
       "path": "CLAUDE_PROJECT_INSTRUCTIONS.md",
-      "sha256": "4311140515ab438d20e4b13428c6b1914cd2a64340622eb1ea2ffcafb0957673",
-      "size": 26972
+      "sha256": "a1f15c703316afb5da9024f9a40c297e054ece5cfa9fe0082cc92dfc6ac2760b",
+      "size": 17912
     },
     {
       "path": "CLAUDE_UPDATE_GUIDE.md",
-      "sha256": "80514b3deb9d10be4946bf87783c9ef99ac9e1eed8330cf15f1dbcd3713185f9",
-      "size": 1561
+      "sha256": "d017d4d1675f16afc8ab608a058207655f5b30c577151a41dac1e312cd283a16",
+      "size": 2164
     },
     {
       "path": "COMMIT_MESSAGE.txt",
-      "sha256": "56cfca84b0bbfbda75f8e61816dd8ab3fa6c5bbed7edc5c121bf7e9ac34154a1",
-      "size": 70
+      "sha256": "0f6692b07b6d89f668f7fa5c34f8a7ff7ac1603bfc954b29e2c1a1dd74c93883",
+      "size": 68
     },
     {
       "path": "CONTRIBUTING.md",
@@ -49,8 +49,8 @@
     },
     {
       "path": "DEPLOYMENT_TEST.md",
-      "sha256": "499e9ac900d72b6b43cba6f870d9df49b37c8fb9e9329365f8fd0b7ab9ef81fe",
-      "size": 600
+      "sha256": "d2db3d671c4f44df2d4b9bc490292f1ca25dd6c26452ff01157d5384aa08a18e",
+      "size": 1203
     },
     {
       "path": "DOCTOR_INTEGRATION_V1.md",
@@ -109,18 +109,18 @@
     },
     {
       "path": "PRODUCT_IDENTITY.json",
-      "sha256": "e756dacadac3e40012f16a93ee90c9f578661bff694de9d1530754f353023e5e",
-      "size": 371
+      "sha256": "cc7b7d5f7a3c45ae3e4211668a254bcc3045a91c6c2078434a9a6107f5399fcd",
+      "size": 717
     },
     {
       "path": "PROJECT_INSTRUCTIONS_TO_PASTE.md",
-      "sha256": "4311140515ab438d20e4b13428c6b1914cd2a64340622eb1ea2ffcafb0957673",
-      "size": 26972
+      "sha256": "a1f15c703316afb5da9024f9a40c297e054ece5cfa9fe0082cc92dfc6ac2760b",
+      "size": 17912
     },
     {
       "path": "PROJECT_RESET_CHECKLIST.md",
-      "sha256": "b6134de2a3d29195c30ffcb2e560e857ea9c28914a75f6e31104f54f40abe895",
-      "size": 534
+      "sha256": "2796ccd134f077c1c06176c8eda24c1a2ca0fa0dfeef57c7492d69e61d6e592a",
+      "size": 1137
     },
     {
       "path": "PUBLICATION_PIPELINE_LOCK.md",
@@ -144,13 +144,13 @@
     },
     {
       "path": "README-FIRST.md",
-      "sha256": "2740e57e44ddbd842c3ce71329b819718983dc92ba16662e3ff4956c2b2038db",
-      "size": 188
+      "sha256": "956c1a070bad3a0d07e170b63823797e3d486c0c55c2d1d04af96a9495a5bd3a",
+      "size": 791
     },
     {
       "path": "README.md",
-      "sha256": "217c9e064a28735f31c409061ac94a49fd3891a88cc17da5c3e94645eac37789",
-      "size": 1573
+      "sha256": "fc240de25f6e475898a30743b290a524a46b4bf287e742cdfa2e885140335d9a",
+      "size": 2176
     },
     {
       "path": "RELEASE_ACCEPTANCE_v0.15.3-alpha.1.md",
@@ -733,6 +733,11 @@
       "size": 471
     },
     {
+      "path": "RELEASE_NOTES_v4.1.0-PC.md",
+      "sha256": "bb59b62e82c78d5d6d5461602e5a3577f148c93b78244f51639a4fe277dc2b20",
+      "size": 448
+    },
+    {
       "path": "SBM9_RELEASE_AUDIT.md",
       "sha256": "454a07867ef6707c3ede87d56c85aa567eee1a8d49d0a3b6df5038f2578e1781",
       "size": 805
@@ -744,8 +749,8 @@
     },
     {
       "path": "SETUP_GUIDE.md",
-      "sha256": "606f927507b05ed250475645598ee2b1f87ee3be531b46bf12ab55b7f8d1ac4c",
-      "size": 748
+      "sha256": "886fe22d6df014cbcfcb47303a5371ef97a470f702f5c2489655f4eacd74363b",
+      "size": 1351
     },
     {
       "path": "SETUP_GUIDE_v3.2.0.md",
@@ -774,7 +779,7 @@
     },
     {
       "path": "VERSION",
-      "sha256": "c8b6d7eee0f9b7cb68c21aaed40c90476b72c8f4b843d0686591cdbb13724034",
+      "sha256": "3b10b6ad566eadbcacadb33c591f1ec629593d6adf47442e56e0f61996829ef7",
       "size": 6
     },
     {
@@ -2774,8 +2779,8 @@
     },
     {
       "path": "claude-project/FILE_LIST.md",
-      "sha256": "c2d50cc95f724f92063f969dcbd339fe024b5932b969208599aea4138522fd8e",
-      "size": 372
+      "sha256": "db3baf10347e70c3bfe0d8c756998c4a65434cdb0034e5281449f15d30ba65e7",
+      "size": 639
     },
     {
       "path": "claude-project/REMOVED_FILES.md",
@@ -3449,8 +3454,8 @@
     },
     {
       "path": "distribution/01_指示/CLAUDE_PROJECT_INSTRUCTIONS.md",
-      "sha256": "4311140515ab438d20e4b13428c6b1914cd2a64340622eb1ea2ffcafb0957673",
-      "size": 26972
+      "sha256": "a1f15c703316afb5da9024f9a40c297e054ece5cfa9fe0082cc92dfc6ac2760b",
+      "size": 17912
     },
     {
       "path": "distribution/02_コンテキスト/01_WRITER_RUNTIME.md",
@@ -3488,9 +3493,14 @@
       "size": 209
     },
     {
+      "path": "distribution/02_コンテキスト/08_WRITER_INSTRUCTION_RULES.md",
+      "sha256": "4311140515ab438d20e4b13428c6b1914cd2a64340622eb1ea2ffcafb0957673",
+      "size": 26972
+    },
+    {
       "path": "distribution/はじめにお読みください.txt",
-      "sha256": "7b660e74a18196e2eff8bacbe7832e8d6ec55fbbfdc1dff412fa1f14f4d93186",
-      "size": 1594
+      "sha256": "578b290f46d8ba0d97bfea87ea982f703fbc393e5d8cbfc48d47a7e4ff61ef1a",
+      "size": 889
     },
     {
       "path": "docs/Architecture/PLATFORM_TREATMENT_INTEGRATION.md",
@@ -3804,8 +3814,8 @@
     },
     {
       "path": "knowledge/README.md",
-      "sha256": "da3a158c92bfc64e2262452c7644adef348ce0344cf66f906db5b001e2ee973b",
-      "size": 936
+      "sha256": "a687aa451416abe7e0a227fc818276d08e97f073acfcbc68508cd46dea36abfd",
+      "size": 1539
     },
     {
       "path": "knowledge/SIMS_WRITER_KNOWLEDGE_PACK.md",
@@ -4699,8 +4709,8 @@
     },
     {
       "path": "learning/README.md",
-      "sha256": "dfbcb98e28b229e9afb5ecb5b16c4d2f927218e7e33050f6c8cba2ff0049732e",
-      "size": 1541
+      "sha256": "aba5b34c5704abdd111657ac764037e55936648981c62dabe730b162ffe090bf",
+      "size": 2144
     },
     {
       "path": "learning/examples/A900001.feedback.json",
@@ -6659,13 +6669,13 @@
     },
     {
       "path": "shared/PRODUCT_IDENTITY.json",
-      "sha256": "95006ce8b4c685aa322a4427beea83c2ebda6f9a44e62f370081e75d74faf084",
-      "size": 277
+      "sha256": "037c5eb0b5f4bec6f9c61195cfd43b47aeb855011e5865623eafdf2c1c0d39ff",
+      "size": 731
     },
     {
       "path": "shared/README.md",
-      "sha256": "6be082e31405b426eeaa24189322b468f064796d23c7855aba3b755878c0f499",
-      "size": 1920
+      "sha256": "8c3552fe452395b7fa0a4c8c8e53606364531a32439f5fbdd715cf983c485362",
+      "size": 2523
     },
     {
       "path": "shared/RELEASE_NOTES_v1.3.4_EDITORIAL_QA_CONTRACT.md",
@@ -6879,7 +6889,7 @@
     },
     {
       "path": "shared/VERSION",
-      "sha256": "eb41f86c3d67299b46490cde10158a521148fdc03641aa14a93fa2797becd78c",
+      "sha256": "3b10b6ad566eadbcacadb33c591f1ec629593d6adf47442e56e0f61996829ef7",
       "size": 6
     },
     {

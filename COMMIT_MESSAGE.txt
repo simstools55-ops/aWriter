@@ -1,1 +1,1 @@
-chore(writer): consolidate Claude instructions and synchronize v4.0.6
+v4.1.0-PC プロジェクトコーディネーター対応正式版

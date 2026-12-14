@@ -5,8 +5,9 @@
   "repository_type": "PRODUCT",
   "platform": "SIMS Editorial Platform",
   "platform_compatibility": "1.x",
-  "current_version": "4.0.6",
+  "current_version": "4.1.0",
   "shared_version": "3.5.1",
-  "release_status": "RELEASE_CANDIDATE",
-  "notes": "Distribution consolidation; live acceptance pending."
+  "release_status": "RELEASED_WITH_DOCUMENTED_LIMITATION",
+  "notes": "内部製品バージョン: 4.1.0。配布識別: PC。配布正本は distribution/。Instructions 1件（9254文字）、コンテキスト 8件。正式Claude配布ZIPと同一内容。既存契約・Shared・過去の開発資料を維持。旧分割ソースからの再ビルドおよび正式番号での実機再試験は未実施。",
+  "distribution_version": "4.1.0-PC"
 }

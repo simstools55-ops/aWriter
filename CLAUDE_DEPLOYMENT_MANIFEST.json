@@ -1,7 +1,7 @@
 {
   "deployment_manifest_version": "1.0",
   "package_name": "SIMS-Writer-Claude",
-  "package_version": "4.0.6",
+  "package_version": "4.1.0",
   "product_code": "WRITER",
   "shared_version": "3.5.1",
   "platform_compatibility": "1.x",
@@ -17,6 +17,7 @@
     "02_コンテキスト/05_WRITER_SHARED.md",
     "02_コンテキスト/06_WRITER_TEMPLATES.md",
     "02_コンテキスト/07_WRITER_MISC.md",
+    "02_コンテキスト/08_WRITER_INSTRUCTION_RULES.md",
     "はじめにお読みください.txt"
   ],
   "forbidden_files": [
@@ -24,13 +25,13 @@
     "examples/",
     "historical release notes/"
   ],
-  "generated_at": "2026-11-28T09:00:00+09:00",
+  "generated_at": "2026-12-14",
   "distribution_root": "distribution",
   "files": [
     {
       "path": "01_指示/CLAUDE_PROJECT_INSTRUCTIONS.md",
-      "sha256": "4311140515ab438d20e4b13428c6b1914cd2a64340622eb1ea2ffcafb0957673",
-      "size": 26972
+      "sha256": "a1f15c703316afb5da9024f9a40c297e054ece5cfa9fe0082cc92dfc6ac2760b",
+      "size": 17912
     },
     {
       "path": "02_コンテキスト/01_WRITER_RUNTIME.md",
@@ -68,9 +69,15 @@
       "size": 209
     },
     {
+      "path": "02_コンテキスト/08_WRITER_INSTRUCTION_RULES.md",
+      "sha256": "4311140515ab438d20e4b13428c6b1914cd2a64340622eb1ea2ffcafb0957673",
+      "size": 26972
+    },
+    {
       "path": "はじめにお読みください.txt",
-      "sha256": "7b660e74a18196e2eff8bacbe7832e8d6ec55fbbfdc1dff412fa1f14f4d93186",
-      "size": 1594
+      "sha256": "578b290f46d8ba0d97bfea87ea982f703fbc393e5d8cbfc48d47a7e4ff61ef1a",
+      "size": 889
     }
-  ]
+  ],
+  "distribution_version": "4.1.0-PC"
 }
